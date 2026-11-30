@@ -1,0 +1,26 @@
+# Netlify / Cloudflare Pages redirects
+# Former WordPress URLs -> this static build. Confirmed against the old sitemap.
+# The wildcard form also handles the trailing-slash variant.
+
+/about-us    /about.html    301
+/about-us/*  /about.html    301
+/gallery     /gallery.html  301
+/gallery/*   /gallery.html  301
+/press       /press.html    301
+/press/*     /press.html    301
+/reservations  /reservations.html  301
+/reservations/* /reservations.html 301
+/contact     /visit.html    301
+/contact/*   /visit.html    301
+/menu        /menu.html     301
+/menu/*      /menu.html     301
+
+/catering-park-hyatt   /   301
+/catering-park-hyatt/* /   301
+/feed                  /   301
+/feed/*                /   301
+
+/winelist    /assets/wine-list.pdf  301
+/winelist/*  /assets/wine-list.pdf  301
+/wp-content/uploads/sites/11/2026/07/I-village-Dinner-Menu-2026.pdf /assets/dinner-menu-2026.pdf 301
+/wp-content/uploads/sites/11/2023/03/winelist.pdf /assets/wine-list.pdf 301

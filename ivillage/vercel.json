@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    { "source": "/about-us", "destination": "/about.html", "permanent": true },
+    { "source": "/about-us/:path*", "destination": "/about.html", "permanent": true },
+    { "source": "/gallery", "destination": "/gallery.html", "permanent": true },
+    { "source": "/gallery/:path*", "destination": "/gallery.html", "permanent": true },
+    { "source": "/press", "destination": "/press.html", "permanent": true },
+    { "source": "/press/:path*", "destination": "/press.html", "permanent": true },
+    { "source": "/reservations", "destination": "/reservations.html", "permanent": true },
+    { "source": "/reservations/:path*", "destination": "/reservations.html", "permanent": true },
+    { "source": "/contact", "destination": "/visit.html", "permanent": true },
+    { "source": "/contact/:path*", "destination": "/visit.html", "permanent": true },
+    { "source": "/menu", "destination": "/menu.html", "permanent": true },
+    { "source": "/menu/:path*", "destination": "/menu.html", "permanent": true },
+    { "source": "/catering-park-hyatt", "destination": "/", "permanent": true },
+    { "source": "/catering-park-hyatt/:path*", "destination": "/", "permanent": true },
+    { "source": "/feed", "destination": "/", "permanent": true },
+    { "source": "/feed/:path*", "destination": "/", "permanent": true },
+    { "source": "/winelist", "destination": "/assets/wine-list.pdf", "permanent": true },
+    { "source": "/winelist/:path*", "destination": "/assets/wine-list.pdf", "permanent": true },
+    { "source": "/wp-content/uploads/sites/11/2026/07/I-village-Dinner-Menu-2026.pdf", "destination": "/assets/dinner-menu-2026.pdf", "permanent": true },
+    { "source": "/wp-content/uploads/sites/11/2023/03/winelist.pdf", "destination": "/assets/wine-list.pdf", "permanent": true }
+  ]
+}
