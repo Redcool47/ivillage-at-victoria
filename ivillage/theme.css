@@ -1,0 +1,50 @@
+/* 1. The Chimney — soot, brick and a single ember line. */
+:root{
+  --bg:#17120e;--ink:#f4ead8;--muted:#b6a68e;--line:rgba(244,234,216,.18);
+  --accent:#e8a33d;--head-solid:rgba(23,18,14,.93);
+  --maxw:1440px;--pad:clamp(1.25rem,4vw,4rem);--radius:0;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --font-display:'Fraunces',Georgia,serif;--font-body:'Manrope',system-ui,sans-serif;
+  --display-weight:600;--h1:clamp(3.4rem,10.5vw,10rem);
+  --hero-scrim:linear-gradient(90deg,rgba(15,10,7,.92),rgba(15,10,7,.25) 70%);
+}
+body{background-image:radial-gradient(circle at 85% 0%,rgba(232,163,61,.07),transparent 45%)}
+.hero{align-items:flex-end;min-height:min(94svh,900px)}
+.hero-media img{object-position:center 40%}
+.hero-inner{max-width:1100px}
+.hero .display{max-width:14ch}
+.hero .display span{display:block}
+.deco-line{position:absolute;left:8%;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,var(--accent) 18%,var(--accent) 82%,transparent);opacity:.55;transform-origin:top;animation:draw 2.2s var(--ease) both}
+@keyframes draw{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.deco-line::after{content:"";position:absolute;left:-3px;top:22%;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 22px 6px rgba(232,163,61,.5);animation:ember 9s ease-in-out infinite}
+@keyframes ember{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(38vh);opacity:.35}}
+.ticker{border-block:1px solid var(--line);overflow:hidden;padding:.9rem 0;background:rgba(0,0,0,.18)}
+.ticker-track{display:flex;gap:4rem;width:max-content;animation:slide 38s linear infinite;font-family:var(--font-display);font-size:1.1rem;letter-spacing:.02em;color:var(--ink)}
+.ticker-track span::after{content:"✳";color:var(--accent);margin-left:4rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+.story-grid{grid-template-columns:1.1fr .9fr}
+.story-media{aspect-ratio:3/4}
+.story-mark{letter-spacing:.14em;font-size:.68rem}
+.menu{background:var(--bg)}
+.menu .section-head p{max-width:36ch}
+.menu-layout{display:block}
+.chapters{display:none}
+.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem clamp(2rem,5vw,5rem)}
+.menu-group{border-top:1px solid var(--line);padding-top:1.5rem}
+.menu-group h3{color:var(--accent);font-size:clamp(1.6rem,3vw,2.4rem)}
+.dish{border-color:var(--line)}
+.dish-price{color:var(--accent)}
+.sets-wrap{margin-top:clamp(3.5rem,7vw,6rem)}
+.set{border-color:var(--line)}
+.set .price{color:var(--accent)}
+.set .price span{font-family:var(--font-body);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.gallery{background:#100c09}
+.strip figure{border:1px solid var(--line)}
+.visit-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.site-foot{background:#100c09}
+@media(max-width:900px){.menu-grid{grid-template-columns:1fr}.visit-grid{grid-template-columns:repeat(2,1fr)}.story-grid{grid-template-columns:1fr}.story-media{aspect-ratio:4/3}}
+@media(max-width:760px){
+ .hero .display{font-size:clamp(3rem,13vw,5rem)}
+ .deco-line{left:5%;opacity:.35}
+ .visit-grid{grid-template-columns:1fr}
+}
